@@ -5,7 +5,8 @@ A personal, unofficial Project Intercept companion dashboard.
 ## Current features
 - Dark command-centre interface with Overview, Roblox profile, Game activity, Analytics, Alerts and AI Analyst sections.
 - Public Roblox username lookup and avatar retrieval through Roblox public APIs.
-- Local browser storage for the linked username, notes and activity journal.
+- Local browser storage for the linked username, notes, activity journal and manual game resource tracker.
+- User-defined resource counts with configurable low-stock thresholds and browser alerts when a manual update crosses the threshold.
 - Browser notification permission control.
 - Project Intercept game link and known Place ID (104009400342433).
 - Clear separation between public Roblox data, locally entered records and unavailable private game data.
